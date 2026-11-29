@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Sheru Bhai</string>
+    <string name="game_version">Sheru Bhai Life v.2</string>
+    <string name="play">Play</string>
+    <string name="settings">Settings</string>
+    <string name="whats_new">What\'s New</string>
+    <string name="rate_us">Rate Us!</string>
+    <string name="guide">Guide</string>
+    <string name="remove_marker">Remove Marker</string>
+    <string name="gun_shop">GUN SHOP</string>
+    <string name="gun_shop_subtitle">Special gun looks</string>
+    <string name="ask_price">Ask Price</string>
+    <string name="back_to_gold">Back to Gold</string>
+    <string name="pichhla">Pichhla</string>
+    <string name="agla">Agla</string>
+    <string name="yours">YOURS</string>
+    <string name="buy">BUY</string>
+    <string name="sheru_subtitle">Duniya ka sabse ameer</string>
+    <string name="vehicles_title">VEHICLES</string>
+    <string name="vehicles_subtitle">Sheru Bhai\'s royal garage</string>
+    <string name="gold_cars">GOLD CARS</string>
+</resources>

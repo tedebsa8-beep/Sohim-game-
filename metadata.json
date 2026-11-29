@@ -1,0 +1,6 @@
+{
+  "name": "Sheru Bhai",
+  "description": "Open-world 3D city sandbox game with luxury vehicles, mansion, gun shop, smartphone, and missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
